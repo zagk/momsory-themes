@@ -1,0 +1,29 @@
+{
+  "momsory": "theme",
+  "version": 1,
+  "name": "Rose Quartz",
+  "author": "zagk",
+  "about": "Muted plum panels with a bright rose quartz accent.",
+  "tags": [
+    "dark",
+    "rose",
+    "soft"
+  ],
+  "mode": "dark",
+  "colors": {
+    "bg": "#19121a",
+    "panel": "#251a27",
+    "panelAlt": "#2f2133",
+    "border": "#442f49",
+    "borderSoft": "#342538",
+    "text": "#f4e9f2",
+    "muted": "#b59cb3",
+    "dim": "#80667f",
+    "accent": "#ff6fa5",
+    "accentAlt": "#e0447f",
+    "control": "#2f2133",
+    "onControl": "#f4e9f2",
+    "coverBg": "#1e1420",
+    "glow": "#ff86b3"
+  }
+}

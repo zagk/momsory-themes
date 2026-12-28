@@ -1,0 +1,29 @@
+{
+  "momsory": "theme",
+  "version": 1,
+  "name": "Aurora Dusk",
+  "author": "zagk",
+  "about": "Deep north-sky navy with an aurora green accent.",
+  "tags": [
+    "dark",
+    "aurora",
+    "green"
+  ],
+  "mode": "dark",
+  "colors": {
+    "bg": "#0d1117",
+    "panel": "#161b22",
+    "panelAlt": "#1c2430",
+    "border": "#2a3441",
+    "borderSoft": "#1f2833",
+    "text": "#e6edf3",
+    "muted": "#9aa8b8",
+    "dim": "#6e7c8c",
+    "accent": "#39d353",
+    "accentAlt": "#2ea043",
+    "control": "#1c2430",
+    "onControl": "#e6edf3",
+    "coverBg": "#121923",
+    "glow": "#3fb950"
+  }
+}

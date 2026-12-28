@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "name": "Momsory Themes",
+  "updated": "2026-12-28",
+  "themes": [
+    {
+      "id": "aurora-dusk",
+      "name": "Aurora Dusk",
+      "author": "zagk",
+      "about": "Deep north-sky navy with an aurora green accent.",
+      "tags": [
+        "dark",
+        "aurora",
+        "green"
+      ],
+      "mode": "dark",
+      "version": "1.0.0",
+      "file": "themes/aurora-dusk.json",
+      "sha256": "ea1560fe308091d27026bd0f9e0fe7759e90a53cfef382bf2d7f8f90c405e53d",
+      "preview": {
+        "bg": "#0d1117",
+        "panel": "#161b22",
+        "text": "#e6edf3",
+        "accent": "#39d353",
+        "accentAlt": "#2ea043"
+      }
+    },
+    {
+      "id": "paper-day",
+      "name": "Paper Day",
+      "author": "zagk",
+      "about": "Warm paper surfaces with a burnt amber accent for daylight listening.",
+      "tags": [
+        "light",
+        "paper",
+        "amber"
+      ],
+      "mode": "light",
+      "version": "1.0.0",
+      "file": "themes/paper-day.json",
+      "sha256": "22040fbaa0c4f60a1ea6bdc254fc2dc0dff159bafb250f37d17a80197fc92840",
+      "preview": {
+        "bg": "#1f1b16",
+        "panel": "#f4efe6",
+        "text": "#2b2620",
+        "accent": "#d97706",
+        "accentAlt": "#b45309"
+      }
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "author": "zagk",
+      "about": "Muted plum panels with a bright rose quartz accent.",
+      "tags": [
+        "dark",
+        "rose",
+        "soft"
+      ],
+      "mode": "dark",
+      "version": "1.0.0",
+      "file": "themes/rose-quartz.json",
+      "sha256": "38dbb3fba443edaef10583f777aecef10a74a1d61e4cf883449db97dd52fd463",
+      "preview": {
+        "bg": "#19121a",
+        "panel": "#251a27",
+        "text": "#f4e9f2",
+        "accent": "#ff6fa5",
+        "accentAlt": "#e0447f"
+      }
+    },
+    {
+      "id": "nord-frost",
+      "name": "Nord Frost",
+      "author": "zagk",
+      "about": "Cool slate blue panels with an icy frost blue accent.",
+      "tags": [
+        "dark",
+        "nord",
+        "blue"
+      ],
+      "mode": "dark",
+      "version": "1.0.0",
+      "file": "themes/nord-frost.json",
+      "sha256": "2ebc2b7ac36cb1e4f55e5bf7c54ea18d95302ce1a4c961901aa904c908aeaddf",
+      "preview": {
+        "bg": "#1c222b",
+        "panel": "#252d3a",
+        "text": "#e5edf7",
+        "accent": "#6fb3e0",
+        "accentAlt": "#4a8cc7"
+      }
+    },
+    {
+      "id": "abel-editorial",
+      "name": "Abel Editorial",
+      "author": "zagk",
+      "about": "Cream editorial page using the bundled Abel font with Korean fallbacks.",
+      "tags": [
+        "light",
+        "editorial",
+        "font"
+      ],
+      "mode": "light",
+      "version": "1.0.0",
+      "file": "themes/abel-editorial.json",
+      "sha256": "f70bd2a9cdcd786d74d8d5e16125c055b1cbe699da3d22f943bc2a43239e4afd",
+      "preview": {
+        "bg": "#241f1a",
+        "panel": "#f6f2e8",
+        "text": "#23201b",
+        "accent": "#b45309",
+        "accentAlt": "#9a3412"
+      },
+      "fonts": [
+        {
+          "file": "fonts/Abel-Regular.woff2",
+          "sha256": "b6423f619a8de111b4bed64fd2380c78101fa619b343df0c50d498ab87b4f233"
+        }
+      ]
+    }
+  ]
+}

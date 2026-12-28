@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momsory Themes</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #0c1016; color: #e6edf3; }
+  header { padding: 40px 24px 24px; max-width: 1100px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -0.02em; }
+  header p { margin: 0; color: #8b98a8; max-width: 720px; line-height: 1.55; }
+  code { background: #17202a; padding: 1px 5px; border-radius: 5px; font-size: 0.9em; }
+  main { max-width: 1100px; margin: 0 auto; padding: 8px 24px 56px; display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 18px; }
+  article { background: #121820; border: 1px solid #222d3a; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .mock { height: 168px; padding: 14px; display: grid; grid-template-columns: 66px 1fr; gap: 12px; }
+  .mock .side { border-radius: 10px; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+  .mock .dot { width: 14px; height: 14px; border-radius: 50%; }
+  .mock .line { height: 5px; border-radius: 99px; opacity: 0.85; }
+  .mock .main { border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 7px; }
+  .mock .cover { width: 30px; height: 30px; border-radius: 50%; margin-bottom: 2px; }
+  .meta { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .meta h2 { margin: 0; font-size: 17px; }
+  .sub { color: #8b98a8; font-size: 12px; }
+  .about { color: #b6c2cf; font-size: 13px; line-height: 1.5; margin: 0; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: #1b2633; color: #9fb0c4; }
+  .row { display: flex; gap: 8px; align-items: center; margin-top: 4px; }
+  a.btn { font-size: 12px; text-decoration: none; color: #0c1016; background: #ffa42b; padding: 6px 10px; border-radius: 8px; font-weight: 600; }
+  a.link { font-size: 12px; color: #8b98a8; }
+  footer { max-width: 1100px; margin: 0 auto; padding: 0 24px 40px; color: #6e7c8c; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Momsory Themes</h1>
+  <p>Code-free JSON themes for the momsory GPUI player. The app reads <code>index.json</code>
+     from this page by default (<code>원격 테마 갤러리</code>). Each theme changes colors, fonts,
+     corners and backgrounds; font bundles may ship TTF/OTF/WOFF2/WOFF files.</p>
+</header>
+<main id="cards"><p style="color:#8b98a8">Loading index.json…</p></main>
+<footer id="footer"></footer>
+<script>
+function el(tag, attrs, children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attrs || {})) {
+    if (key === "style") node.style.cssText = value;
+    else if (key === "text") node.textContent = value;
+    else node.setAttribute(key, value);
+  }
+  for (const child of children || []) node.appendChild(child);
+  return node;
+}
+function mock(preview) {
+  const p = preview || { bg: "#0d1117", panel: "#161b22", text: "#e6edf3", accent: "#39d353", accentAlt: "#2ea043" };
+  const side = el("div", { class: "side", style: "background:" + p.panel }, [
+    el("div", { class: "dot", style: "background:" + p.accent }),
+    el("div", { class: "line", style: "width:80%;background:" + p.text }),
+    el("div", { class: "line", style: "width:60%;background:" + p.text + ";opacity:.45" }),
+    el("div", { class: "line", style: "width:70%;background:" + p.accent + ";opacity:.8" })
+  ]);
+  const main = el("div", { class: "main", style: "background:" + p.panel + "cc" }, [
+    el("div", { class: "cover", style: "background:" + p.accentAlt }),
+    el("div", { class: "line", style: "width:62%;height:8px;background:" + p.text }),
+    el("div", { class: "line", style: "width:40%;background:" + p.text + ";opacity:.5" }),
+    el("div", { class: "line", style: "width:86%;background:" + p.accent })
+  ]);
+  return el("div", { class: "mock", style: "background:" + p.bg }, [side, main]);
+}
+fetch("index.json", { cache: "no-store" }).then((r) => r.json()).then((index) => {
+  const cards = document.getElementById("cards");
+  cards.replaceChildren();
+  document.getElementById("footer").textContent =
+    (index.name || "Momsory Themes") + " · updated " + (index.updated || "") + " · " + index.themes.length + " themes";
+  for (const theme of index.themes) {
+    const tags = el("div", { class: "tags" }, (theme.tags || []).map((tag) => el("span", { class: "tag", text: tag })));
+    const row = el("div", { class: "row" }, [
+      el("a", { class: "btn", href: theme.file, text: "Download JSON" }),
+      el("a", { class: "link", href: theme.file, target: "_blank", rel: "noreferrer", text: theme.mode + " · v" + theme.version }),
+    ]);
+    if ((theme.fonts || []).length > 0) {
+      row.appendChild(el("span", { class: "tag", text: "font bundle" }));
+    }
+    const meta = el("div", { class: "meta" }, [
+      el("h2", { text: theme.name }),
+      el("div", { class: "sub", text: theme.id + " · " + theme.author + " · sha256 " + String(theme.sha256 || "").slice(0, 12) + "…" }),
+      el("p", { class: "about", text: theme.about }),
+      tags,
+      row,
+    ]);
+    cards.appendChild(el("article", {}, [mock(theme.preview), meta]));
+  }
+}).catch((error) => {
+  document.getElementById("cards").replaceChildren(el("p", { text: "Failed to load index.json: " + error }));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "momsory": "theme",
+  "version": 1,
+  "name": "Nord Frost",
+  "author": "zagk",
+  "about": "Cool slate blue panels with an icy frost blue accent.",
+  "tags": [
+    "dark",
+    "nord",
+    "blue"
+  ],
+  "mode": "dark",
+  "colors": {
+    "bg": "#1c222b",
+    "panel": "#252d3a",
+    "panelAlt": "#2e3847",
+    "border": "#3d4a5c",
+    "borderSoft": "#313c4b",
+    "text": "#e5edf7",
+    "muted": "#9fb0c4",
+    "dim": "#73859a",
+    "accent": "#6fb3e0",
+    "accentAlt": "#4a8cc7",
+    "control": "#2e3847",
+    "onControl": "#e5edf7",
+    "coverBg": "#202833",
+    "glow": "#88ccf2"
+  }
+}

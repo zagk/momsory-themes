@@ -1,0 +1,29 @@
+{
+  "momsory": "theme",
+  "version": 1,
+  "name": "Paper Day",
+  "author": "zagk",
+  "about": "Warm paper surfaces with a burnt amber accent for daylight listening.",
+  "tags": [
+    "light",
+    "paper",
+    "amber"
+  ],
+  "mode": "light",
+  "colors": {
+    "bg": "#1f1b16",
+    "panel": "#f4efe6",
+    "panelAlt": "#fffaf0",
+    "border": "#3a332b",
+    "borderSoft": "#d8cfc0",
+    "text": "#2b2620",
+    "muted": "#6f665a",
+    "dim": "#8a8073",
+    "accent": "#d97706",
+    "accentAlt": "#b45309",
+    "control": "#2c2620",
+    "onControl": "#fff7e8",
+    "coverBg": "#2b2620",
+    "glow": "#f59e0b"
+  }
+}

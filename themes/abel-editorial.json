@@ -1,0 +1,39 @@
+{
+  "momsory": "theme",
+  "version": 1,
+  "name": "Abel Editorial",
+  "author": "zagk",
+  "about": "Cream editorial page using the bundled Abel font with Korean fallbacks.",
+  "tags": [
+    "light",
+    "editorial",
+    "font"
+  ],
+  "mode": "light",
+  "colors": {
+    "bg": "#241f1a",
+    "panel": "#f6f2e8",
+    "panelAlt": "#fffdf7",
+    "border": "#3a332b",
+    "borderSoft": "#d9d0c0",
+    "text": "#23201b",
+    "muted": "#746b5e",
+    "dim": "#8d8375",
+    "accent": "#b45309",
+    "accentAlt": "#9a3412",
+    "control": "#2a2520",
+    "onControl": "#fff4e3",
+    "coverBg": "#2a2520",
+    "glow": "#c2410c"
+  },
+  "fonts": {
+    "ui": [
+      "Abel",
+      "Malgun Gothic"
+    ],
+    "mono": [
+      "Courier New",
+      "Batang"
+    ]
+  }
+}

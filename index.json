@@ -1,7 +1,8 @@
 {
   "version": 1,
   "name": "Momsory Themes",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
+  "revoked": [],
   "themes": [
     {
       "id": "aurora-dusk",
@@ -118,6 +119,29 @@
           "sha256": "b6423f619a8de111b4bed64fd2380c78101fa619b343df0c50d498ab87b4f233"
         }
       ]
+    },
+    {
+      "id": "pine-ledger",
+      "name": "Pine Ledger",
+      "author": "zagk",
+      "about": "Deep pine panels with a warm brass accent, soft corners, compact rows and gentler motion.",
+      "tags": [
+        "dark",
+        "pine",
+        "brass",
+        "compact"
+      ],
+      "mode": "dark",
+      "version": "1.0.0",
+      "file": "themes/pine-ledger.json",
+      "sha256": "b5f11e3f63e1858cfda6230a39eb378c45122462d02c7d39ca60eec7b04477ef",
+      "preview": {
+        "bg": "#0f1a17",
+        "panel": "#16241f",
+        "text": "#e8f1ec",
+        "accent": "#e0a458",
+        "accentAlt": "#c98a3c"
+      }
     }
   ]
 }

@@ -142,6 +142,29 @@
         "accent": "#e0a458",
         "accentAlt": "#c98a3c"
       }
+    },
+    {
+      "id": "linen-grove",
+      "name": "Linen Grove",
+      "author": "zagk",
+      "about": "Warm linen surfaces with a fresh forest green accent, soft corners, alternating rows and a gentle backdrop gradient.",
+      "tags": [
+        "light",
+        "linen",
+        "green",
+        "soft"
+      ],
+      "mode": "light",
+      "version": "1.0.0",
+      "file": "themes/linen-grove.json",
+      "sha256": "569cc3c010c1982d851336964e823dd6839d5c81faaf2bb3f54f7220aca8d0b0",
+      "preview": {
+        "bg": "#f3f0e8",
+        "panel": "#fbf9f3",
+        "text": "#232920",
+        "accent": "#3f7d5b",
+        "accentAlt": "#2f6147"
+      }
     }
   ]
 }

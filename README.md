@@ -64,7 +64,8 @@ Default remote theme gallery for the momsory GPUI player, served with GitHub Pag
   (`heading`/`body`/`caption`, 0.8–1.3), `widgetScales`
   (`sidebar`/`playlist`/`player`/`pages`, 0.8–1.3), `motion`
   (`full`/`reduced`), `backdrop` (`solid`/`gradient`). `pine-ledger` exercises
-  every style group plus UI/mono fallback stacks.
+  every style group plus UI/mono fallback stacks; `linen-grove` applies the
+  style fields to a light theme.
 
 ## Current themes
 
@@ -78,6 +79,9 @@ Default remote theme gallery for the momsory GPUI player, served with GitHub Pag
   accent; soft corners, row stripes, compact density, `textScale` 1.05,
   heading/caption role scales, sidebar/playlist widget scales, reduced motion
   and a gradient backdrop (added to showcase the theme `style` schema).
+- **linen-grove** (light, 2026-12-30): warm linen surfaces with a fresh
+  forest green accent; soft corners, row stripes, a gradient backdrop and a
+  1.05 heading role scale.
 
 ## Fonts
 

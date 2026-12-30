@@ -1,0 +1,38 @@
+{
+  "momsory": "theme",
+  "version": 1,
+  "name": "Linen Grove",
+  "author": "zagk",
+  "about": "Warm linen surfaces with a fresh forest green accent, soft corners, alternating rows and a gentle backdrop gradient.",
+  "tags": [
+    "light",
+    "linen",
+    "green",
+    "soft"
+  ],
+  "mode": "light",
+  "colors": {
+    "bg": "#f3f0e8",
+    "panel": "#fbf9f3",
+    "panelAlt": "#ece8dd",
+    "border": "#c9c2b2",
+    "borderSoft": "#ded8ca",
+    "text": "#232920",
+    "muted": "#5b6154",
+    "dim": "#767b6f",
+    "accent": "#3f7d5b",
+    "accentAlt": "#2f6147",
+    "control": "#e4dfd2",
+    "onControl": "#232920",
+    "coverBg": "#2b332a",
+    "glow": "#6aa07f"
+  },
+  "style": {
+    "corners": "soft",
+    "stripes": true,
+    "backdrop": "gradient",
+    "typeRoles": {
+      "heading": 1.05
+    }
+  }
+}

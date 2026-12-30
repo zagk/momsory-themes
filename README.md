@@ -62,8 +62,10 @@ Default remote theme gallery for the momsory GPUI player, served with GitHub Pag
   `corners` (`default`/`square`/`soft`/`round`), `stripes` (bool), `density`
   (`default`/`compact`), `textScale` (0.85–1.2), `typeRoles`
   (`heading`/`body`/`caption`, 0.8–1.3), `widgetScales`
-  (`sidebar`/`playlist`/`player`/`pages`, 0.8–1.3), `motion`
-  (`full`/`reduced`), `backdrop` (`solid`/`gradient`). `pine-ledger` exercises
+  (`sidebar`/`playlist`/`player`/`pages`, 0.8–1.3), `margin` (outer content
+  margin in px, 0–32, default 14; `0` is grid mode: no margins/gaps and square
+  corners), `motion` (`full`/`reduced`), `backdrop` (`solid`/`gradient`).
+  `pine-ledger` exercises
   every style group plus UI/mono fallback stacks; `linen-grove` applies the
   style fields to a light theme.
 
